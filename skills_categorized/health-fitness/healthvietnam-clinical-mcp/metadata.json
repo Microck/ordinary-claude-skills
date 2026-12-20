@@ -1,0 +1,14 @@
+{
+  "id": "healthvietnam-healthvietnam-com-skills-healthvietnam-clinical-mcp-skill-md",
+  "name": "healthvietnam-clinical-mcp",
+  "author": "HealthVietnam",
+  "authorAvatar": "https://avatars.githubusercontent.com/u/253035011?v=4",
+  "description": "Zero-auth Streamable HTTP MCP workflow (https://healthvietnam.com/mcp) and WHO Asia-Pacific clinical thresholds (BMI >=23/25, CKD-EPI 2021 eGFR, ADAG eAG, FIB-4, HOMA-IR) with Zero-PHI hygiene and red-flag escalation.",
+  "githubUrl": "https://github.com/healthvietnam/healthvietnam.com",
+  "stars": 5,
+  "forks": 0,
+  "updatedAt": 1797724800,
+  "hasMarketplace": false,
+  "path": "SKILL.md",
+  "branch": "main"
+}
