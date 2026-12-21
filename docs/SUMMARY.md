@@ -854,6 +854,7 @@
   * [execute-plan](pages/health-fitness.md?id=execute-plan)
   * [file-organizer](pages/health-fitness.md?id=file-organizer)
   * [gerrit](pages/health-fitness.md?id=gerrit)
+  * [healthvietnam-clinical-mcp](pages/health-fitness.md?id=healthvietnam-clinical-mcp)
   * [github-project-management](pages/health-fitness.md?id=github-project-management)
   * [gpt5-consultant](pages/health-fitness.md?id=gpt5-consultant)
   * [lead-research-assistant](pages/health-fitness.md?id=lead-research-assistant)
